@@ -1,0 +1,16 @@
+### Add a favorite city
+POST http://localhost:8080/favorites?city=Irving
+
+### Add another
+POST http://localhost:8080/favorites?city=Dallas
+
+###
+POST http://localhost:8080/favorites?city=Austin
+
+### List favorites
+GET http://localhost:8080/favorites
+
+### Delete by id (adjust id)
+DELETE http://localhost:8080/favorites/1
+
+
